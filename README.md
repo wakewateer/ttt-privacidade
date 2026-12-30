@@ -1,6 +1,6 @@
 # Política de privacidade - TTT (Trade To Text)
 
-Última atualização: 30/12/2026. Vale para a versão 1.12.1 da extensão.
+Última atualização: 30/12/2026. Vale para a versão 1.12.2 da extensão.
 
 [English version below](#privacy-policy---ttt-trade-to-text)
 
@@ -47,7 +47,7 @@ A TTT grava a lista de itens na área de transferência quando você clica em co
 ## Permissões
 
 - `clipboardWrite`: gravar a lista na área de transferência.
-- `https://steamcommunity.com/*`: ler os itens na página da troca.
+- `https://steamcommunity.com/tradeoffer/new/*`: ler os itens na página da troca. A extensão não tem acesso às outras páginas da Steam.
 - `https://api.openskin.dev/*`: consultar os preços.
 
 ## Uso limitado dos dados
@@ -64,7 +64,7 @@ A TTT não é afiliada à Valve, à Steam, à OpenSkin nem aos sites citados.
 
 # Privacy policy - TTT (Trade To Text)
 
-Last updated: December 30, 2026. Applies to version 1.12.1.
+Last updated: December 30, 2026. Applies to version 1.12.2.
 
 TTT is a Chrome extension that copies the items your trade partner added to a Steam trade as text, optionally with an estimated price for each one.
 
@@ -78,7 +78,7 @@ TTT is a Chrome extension that copies the items your trade partner added to a St
 
 **Clipboard.** TTT writes the item list to the clipboard when you copy or re-evaluate, and whenever the partner's items change if "Copiar rápido" (quick copy) is on. It does not read the clipboard.
 
-**Permissions.** `clipboardWrite` writes the list to the clipboard, `https://steamcommunity.com/*` reads the items on the trade page, and `https://api.openskin.dev/*` looks up prices.
+**Permissions.** `clipboardWrite` writes the list to the clipboard, `https://steamcommunity.com/tradeoffer/new/*` reads the items on the trade page (TTT has no access to other Steam pages), and `https://api.openskin.dev/*` looks up prices.
 
 **Limited Use.** TTT's use of information it receives adheres to the [Chrome Web Store User Data Policy](https://developer.chrome.com/docs/webstore/program-policies/limited-use), including the Limited Use requirements. Data is used only to copy the items and show prices. It is not sold, used for advertising or creditworthiness, or read by the developer.
 
